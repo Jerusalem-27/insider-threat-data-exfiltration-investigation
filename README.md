@@ -8,6 +8,68 @@ By correlating network traffic, host artifacts, and email evidence, the full att
 
 ---
 
+## Investigation Evidence  
+
+### 1. Suspicious Network Activity Detection  
+
+<p align="center">
+  <img src="./evidence/01 - suspicious-file-transfer.png" width="800">
+</p>
+
+Identified abnormal outbound traffic involving FTP communication with an external IP, indicating potential unauthorized data transfer.
+
+---
+
+### 2. FTP Session Reconstruction  
+
+<p align="center">
+  <img src="./evidence/02 - ftp-login-activity.png" width="800">
+</p>
+
+Reconstructed FTP sessions to extract authentication data and file transfer activity, confirming successful login using valid employee credentials.
+
+---
+
+### 3. Email Communication Analysis  
+
+<p align="center">
+  <img src="./evidence/03 - email-communication.png" width="800">
+</p>
+
+Analyzed email artifacts and identified communication between an internal user and an external entity, confirming insider involvement.
+
+---
+
+### 4. Spyware Deployment Evidence  
+
+<p align="center">
+  <img src="./evidence/04 - keylogger-instruction.png" width="800">
+</p>
+
+Discovered email instructions directing installation of keylogger spyware, indicating intentional monitoring and credential harvesting.
+
+---
+
+### 5. Registry & Persistence Analysis  
+
+<p align="center">
+  <img src="./evidence/05 - registry-firewall-rule.png" width="800">
+</p>
+
+Analyzed Windows Registry and identified firewall rule modifications allowing unauthorized software communication, confirming persistence and evasion.
+
+---
+
+### 6. Data Exfiltration Confirmation  
+
+<p align="center">
+  <img src="./evidence/06 - email-data-exfiltration.png" width="800">
+</p>
+
+Verified sensitive data transfer through email attachments and FTP sessions, confirming successful data exfiltration.
+
+---
+
 ## Detection Logic Summary  
 
 The detection logic focuses on identifying insider-assisted compromise and data exfiltration through multi-source correlation.
